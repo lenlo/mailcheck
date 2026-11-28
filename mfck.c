@@ -7,6 +7,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdarg.h>
+#include <stdbool.h>
 #include <unistd.h>
 #include <string.h>
 #include <ctype.h>
@@ -78,8 +79,6 @@
 
 #define String_Define(NAM, CSTR)			\
     const String NAM = {CSTR, sizeof(CSTR)-1, kString_Const};
-
-typedef enum {false = 0, true = !false} bool;
 
 typedef enum {
     kString_Shared = 0,
